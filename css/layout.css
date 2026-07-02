@@ -1,0 +1,205 @@
+/*=====================================================
+  layout.css
+  Advanced Grid & Flexbox Layouts
+=====================================================*/
+
+/* ==========================
+   Main Container
+========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto;
+}
+
+/* ==========================
+   Hero Layout
+========================== */
+
+.hero{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:4rem;
+    align-items:center;
+}
+
+/* ==========================
+   About Layout
+========================== */
+
+.about__grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:3rem;
+    align-items:center;
+}
+
+/* ==========================
+   Skills Layout
+========================== */
+
+.skills__grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:2rem;
+}
+
+/* ==========================
+   Projects Layout
+========================== */
+
+.projects__grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:2rem;
+}
+
+.project-card{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+/* ==========================
+   Gallery Layout
+========================== */
+
+.gallery__grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+.gallery__grid img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+
+    border-radius:12px;
+
+}
+
+/* Featured Images */
+
+.gallery__grid img:first-child{
+
+    grid-column:span 2;
+
+    grid-row:span 2;
+
+    height:520px;
+
+}
+
+.gallery__grid img:nth-child(5){
+
+    grid-column:span 2;
+
+}
+
+/* ==========================
+   Contact Layout
+========================== */
+
+.contact{
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.contact__form{
+
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    max-width:700px;
+
+}
+
+/* ==========================
+   Footer Layout
+========================== */
+
+.footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:992px){
+
+.hero,
+.about__grid{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery__grid{
+
+grid-template-columns:
+repeat(2,1fr);
+
+}
+
+.gallery__grid img:first-child{
+
+grid-column:span 2;
+
+height:350px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery__grid{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery__grid img,
+.gallery__grid img:first-child,
+.gallery__grid img:nth-child(5){
+
+grid-column:auto;
+grid-row:auto;
+height:260px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.container{
+
+width:95%;
+
+}
+
+section{
+
+padding:70px 5%;
+
+}
+
+}

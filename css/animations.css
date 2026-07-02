@@ -1,0 +1,287 @@
+/*=====================================================
+ animations.css
+=====================================================*/
+
+/* ==========================
+   Global Transitions
+========================== */
+
+*{
+
+transition:
+background .3s,
+color .3s,
+transform .3s,
+box-shadow .3s;
+
+}
+
+/* ==========================
+   Fade Up Animation
+========================== */
+
+@keyframes fadeInUp{
+
+0%{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.fade-up{
+
+animation:
+fadeInUp
+.8s
+ease
+both;
+
+}
+
+/* ==========================
+   Zoom Animation
+========================== */
+
+@keyframes zoomIn{
+
+0%{
+
+opacity:0;
+transform:scale(.8);
+
+}
+
+100%{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+.zoom{
+
+animation:
+zoomIn
+.8s
+ease;
+
+}
+
+/* ==========================
+   Floating Animation
+========================== */
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+.hero__image img{
+
+animation:
+floating
+4s
+ease-in-out
+infinite;
+
+}
+
+/* ==========================
+   Button Hover
+========================== */
+
+.btn:hover{
+
+transform:
+translateY(-5px)
+scale(1.03);
+
+box-shadow:
+0 10px 25px
+rgba(0,0,0,.2);
+
+}
+
+/* ==========================
+   Card Hover
+========================== */
+
+.skill-card:hover,
+.project-card:hover{
+
+transform:
+translateY(-10px);
+
+box-shadow:
+0 15px 35px
+rgba(0,0,0,.2);
+
+}
+
+/* ==========================
+   Gallery Hover
+========================== */
+
+.gallery__grid img:hover{
+
+transform:
+scale(1.05);
+
+filter:
+brightness(110%);
+
+}
+
+/* ==========================
+   Navigation Hover
+========================== */
+
+.nav__list a{
+
+position:relative;
+
+}
+
+.nav__list a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+bottom:-5px;
+
+width:0;
+height:2px;
+
+background:var(--accent-color);
+
+transition:.3s;
+
+}
+
+.nav__list a:hover::after{
+
+width:100%;
+
+}
+
+/* ==========================
+   Section Animation
+========================== */
+
+.section-title{
+
+animation:
+fadeInUp
+1s;
+
+}
+
+/* ==========================
+   Input Focus
+========================== */
+
+.contact__form input:focus,
+.contact__form textarea:focus{
+
+box-shadow:
+0 0 10px
+rgba(67,97,238,.35);
+
+}
+
+/* ==========================
+   Theme Button
+========================== */
+
+.theme-btn:hover{
+
+transform:
+rotate(180deg);
+
+}
+
+/* ==========================
+   Pulse Animation
+========================== */
+
+@keyframes pulse{
+
+0%{
+
+box-shadow:0 0 0 0 rgba(67,97,238,.5);
+
+}
+
+70%{
+
+box-shadow:0 0 0 15px rgba(67,97,238,0);
+
+}
+
+100%{
+
+box-shadow:0 0 0 0 rgba(67,97,238,0);
+
+}
+
+}
+
+.theme-btn{
+
+animation:
+pulse
+2.5s
+infinite;
+
+}
+
+/* ==========================
+   Smooth Appearance
+========================== */
+
+.hidden{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+.show{
+
+opacity:1;
+transform:translateY(0);
+
+transition:all .8s ease;
+
+}
